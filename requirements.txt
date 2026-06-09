@@ -1,2 +1,1 @@
-Django==5.2.1
-gunicorn
+Django==3.2.25
